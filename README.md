@@ -263,9 +263,17 @@ Definiciones de tipos TypeScript:
 - [ ] Modo oscuro/claro alternativo
 - [ ] Búsqueda y filtrado de asistentes
 
-## Licencia
+## Decisiones Técnicas
 
-Este proyecto es privado y está destinado para uso interno.
+Elegí Next.js 15 por su manejo eficiente de rutas y LocalStorage para asegurar la persistencia sin necesidad de una base de datos externa, priorizando la velocidad de carga.
+
+## Prioridades
+
+Prioricé la validación de lógica de negocio (suma del 100%) y el feedback visual del chat sobre otras funciones menos críticas como la integración real con una API de IA
+
+## >Tiempo
+
+Aproximadamente 4-6 horas de desarrollo enfocado en pulir detalles de UX y arquitectura de componentes
 
 ## Desarrollo
 
